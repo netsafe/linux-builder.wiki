@@ -1,0 +1,11 @@
+Welcome to the linux-builder wiki!
+* Project Directory structure
+# [[Basic files from repo]]
+# [[Adding your specific files]]
+# [[Module definition format]]
+# [[Toolchain definition format]]
+# [[Target definition format]]
+* [[Script API]]
+* [[Script configuration]]
+
+
