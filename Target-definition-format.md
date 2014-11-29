@@ -1,0 +1,1 @@
+Targets are the simpliest files in the system - they consist of just one function `target_name`_execute, that is executed when we need to build that target.
